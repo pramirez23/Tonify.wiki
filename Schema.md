@@ -1,4 +1,4 @@
-## Users
+## `users`
 | column name       | data type | details                   |
 |-------------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
@@ -16,7 +16,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## Songs
+## `songs`
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
@@ -31,7 +31,7 @@
 * index on `album_id`
 * Each song `has_many` likes `as: :likable`
 
-## Albums
+## `albums`
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
@@ -48,7 +48,7 @@
 * index on `artist_id`
 * Each album `has_many` likes `as: :likable`
 
-## Artists
+## `artists`
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
@@ -61,7 +61,7 @@
 * index on `name`
 * Each artist `has_many` likes `as: :likable`
 
-## Likes
+## `likes`
 | column name    | data type | details                        |
 |----------------|-----------|--------------------------------|
 | `id`           | integer   | not null, primary key          |
@@ -77,7 +77,7 @@
 
 // `likes` will have polymorphic associations because they can belong to different types of models
 
-## Playlists
+## `playlists`
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
@@ -92,7 +92,7 @@
 * index on `name`
 * Each playlist `has_many` likes `as: :likable`
 
-## Playlist Songs
+## `playlist_songs`
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, indexed, primary key |
