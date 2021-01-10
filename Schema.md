@@ -70,12 +70,14 @@
 | `created_at`   | datetime  | not null                       |
 | `updated_at`   | datetime  | not null                       |
 
+// `likes` will have polymorphic associations because they can belong to different types of models
+
 * `likes` will belong to `likable, polymorphic: true` 
 * `likable_id` references `songs`, `albums`, `artists`, and `playlists`
 * index on `likable_id`
 * index on `likable_type`
 
-// `likes` will have polymorphic associations because they can belong to different types of models
+
 
 ## `playlists`
 | column name   | data type | details                        |
@@ -101,7 +103,8 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
+// Join table of `playlists` and `songs`
+
 * `playlist_id` references `playlists`
 * `song_id` references `songs`
 
-// Join table of `playlists` and `songs`
