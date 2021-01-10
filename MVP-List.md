@@ -13,6 +13,7 @@ Tonify, a Spotify clone, is an audio streaming application that allows users to 
 - Logged in users can save songs to their library
 - Logged in users can update their library by deleting or adding songs
 - Users can organize and view the songs in their library by date added, title, artist, or album
+- Users can like songs, albums, artists, or playlists to add them to their personal library
 
 ## 4. Playlist CRUD (2 days)
 - Logged in users can view, create, edit, and delete playlists
