@@ -62,13 +62,13 @@
 * Each artist `has_many` likes `as: :likable`
 
 ## Likes
-| column name  | data type | details                        |
-|--------------|-----------|--------------------------------|
-| id           | integer   | not null, primary key          |
-| likable_id   | integer   | not null, indexed, foreign key |
-| likable_type | string    | not null, indexed              |
-| created_at   | datetime  | not null                       |
-| updated_at   | datetime  | not null                       |
+| column name    | data type | details                        |
+|----------------|-----------|--------------------------------|
+| `id`           | integer   | not null, primary key          |
+| `likable_id`   | integer   | not null, indexed, foreign key |
+| `likable_type` | string    | not null, indexed              |
+| `created_at`   | datetime  | not null                       |
+| `updated_at`   | datetime  | not null                       |
 
 * `likes` will belong to `likable, polymorphic: true` 
 * `likable_id` references `songs`, `albums`, `artists`, and `playlists`
