@@ -72,8 +72,9 @@
 
 // `likes` will have polymorphic associations because they can belong to different types of models
 
-* `likes` will belong to `likable, polymorphic: true` 
-* `likable_id` references `songs`, `albums`, `artists`, and `playlists`
+* `likes` will belong to `likable, polymorphic: true`
+* `likable_id` references `likes` that belong to `songs`, `albums`, `artists`, and `playlists`
+* `likable_type` references name of model that the like belongs to
 * index on `likable_id`
 * index on `likable_type`
 
