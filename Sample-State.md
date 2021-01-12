@@ -46,7 +46,6 @@
         track_num: 11,
         explicit: true,
         duration: 156
-        
       },
       4: {
         id: 4,
@@ -67,7 +66,8 @@
         songIds: [2, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18],
         year: 2020,
         genre: "Hip-Hop/Rap",
-        duration: 2556
+        duration: 2556,
+        albumArtUrl: "albumImageUrlHere"
       },
       2: {
         id: 2,
@@ -77,7 +77,8 @@
         songIds: [1],
         year: 2017,
         genre: "K-Pop",
-        duration: 246
+        duration: 246,
+        albumArtUrl: "albumImageUrlHere"
       },
       3: {
         id: 3,
@@ -87,7 +88,8 @@
         songIds: [19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32],
         year: 2020,
         genre: "Pop",
-        duration: 2474
+        duration: 2474,
+        albumArtUrl: "albumImageUrlHere"
       }
     },
     artists: {
@@ -96,21 +98,24 @@
         name: "Jack Harlow",
         bio: "Flaunting sleek flows, nimble wordplay, unpredictable rhyme patterns...",
         verified: true,
-        albumIds: [1]
+        albumIds: [1],
+        artistImgUrl: "artistImageUrlHere"
       },
       2: {
         id: 2,
         name: "Jay Park",
         bio: "For over a decade, multi-platinum, Korean-American hip-hop artist Jay Park...",
         verified: true,
-        albumIds: [2]
+        albumIds: [2],
+        artistImgUrl: "artistImageUrlHere"
       },
       3: {
         id: 3,
         name: "Ariana Grande",
         bio: "Ariana Grande is perhaps the quintessential pop star of the last half of the 2010s...",
         verified: true,
-        albumIds: [3]
+        albumIds: [3],
+        artistImgUrl: "artistImageUrlHere"
       }
     },
     playlists: {
