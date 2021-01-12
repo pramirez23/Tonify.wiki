@@ -34,6 +34,7 @@
 
 * index on `title`
 * `album_id` references `albums`
+
 * index on `album_id`
 * Each song `has_many` likes `as: :likable`
 
@@ -68,6 +69,7 @@
 | `updated_at`  | datetime  | not null              |
 
 * index on `name`
+* Each artist `has_many` songs through the albums table
 * Each artist `has_many` likes `as: :likable`
 
 ## `likes`
