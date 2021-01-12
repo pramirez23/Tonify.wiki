@@ -8,7 +8,8 @@
         likedSongIds: [1, 2, 3, 4],
         likedAlbumIds: [2],
         likedArtistIds: [2, 3],
-        likedPlaylistIds: [1, 2]
+        likedPlaylistIds: [1, 2],
+        profileImgUrl: "profileImgUrlHere"
       },
       2: {
         id: 2,
@@ -16,7 +17,8 @@
         likedSongIds: [2, 3],
         likedAlbumIds: [1, 2, 3],
         likedArtistIds: [1],
-        likedPlaylistIds: [1, 2]
+        likedPlaylistIds: [1, 2],
+        profileImgUrl: "profileImgUrlHere"
       }
     },
     songs: {
