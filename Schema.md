@@ -45,8 +45,11 @@
 | `year`        | integer   | not null                       |
 | `single`      | boolean   | not null                       |
 | `genre`       | string    | not null                       |
+| `duration`    | integer   | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
+
+// `duration` is the duration of a song in seconds
 
 * index on `title`
 * `artist_id` references `artists`
