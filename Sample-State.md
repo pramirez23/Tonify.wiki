@@ -126,7 +126,8 @@
         name: "Shower Jams",
         description: "Songs to play in the shower!",
         private: false,
-        playlistSongIds: [1, 2, 3]
+        playlistSongIds: [1, 2, 3],
+        playlistImgUrl: "playlistImageUrlHere"
       },
       2: {
         id: 2,
@@ -134,7 +135,8 @@
         name: "Workout Music",
         description: "Get pumped with these essential workout tracks.",
         private: false,
-        playlistSongIds: [4, 5, 6]
+        playlistSongIds: [4, 5, 6],
+        playlistImgUrl: "playlistImageUrlHere"
       }
     }
   },
