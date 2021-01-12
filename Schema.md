@@ -89,8 +89,8 @@
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
-| `name`        | string    | not null, indexed              |
 | `user_id`     | integer   | not null, indexed, foreign key |
+| `name`        | string    | not null, indexed              |
 | `private`     | boolean   | not null                       |
 | `description` | text      |                                |
 | `created_at`  | datetime  | not null                       |
