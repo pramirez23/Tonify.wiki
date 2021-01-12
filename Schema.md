@@ -69,7 +69,7 @@
 | `updated_at`  | datetime  | not null              |
 
 * index on `name`
-* Each artist `has_many` songs through the albums table
+* Each artist `has_many` `songs` through the `albums` table
 * Each artist `has_many` likes `as: :likable`
 
 ## `likes`
