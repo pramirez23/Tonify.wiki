@@ -25,11 +25,11 @@
 | `album_id`    | integer   | not null, indexed, foreign key |
 | `title`       | string    | not null, indexed              |
 | `track_num`   | integer   | not null                       |
-| `duration_s`  | integer   | not null                       |
+| `duration`    | integer   | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-// `duration_s` is the duration of a song in seconds
+// `duration` is the duration of a song in seconds
 
 * index on `title`
 * `album_id` references `albums`
