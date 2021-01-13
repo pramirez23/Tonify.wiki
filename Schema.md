@@ -91,8 +91,6 @@
 * index on `likable_id`
 * index on `likable_type`
 
-
-
 ## `playlists`
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
