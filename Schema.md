@@ -76,6 +76,7 @@
 | column name    | data type | details                        |
 |----------------|-----------|--------------------------------|
 | `id`           | integer   | not null, primary key          |
+| `user_id`      | integer   | not null, indexed, foreign key |
 | `likable_id`   | integer   | not null, indexed, foreign key |
 | `likable_type` | string    | not null, indexed              |
 | `created_at`   | datetime  | not null                       |
@@ -85,6 +86,7 @@
 
 * `likes` will belong to `likable, polymorphic: true`
 * `likable_id` references `likes` that belong to `songs`, `albums`, `artists`, and `playlists`
+* `user_id` references `users`
 * `likable_type` references name of model that the like belongs to
 * index on `likable_id`
 * index on `likable_type`
