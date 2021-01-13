@@ -9,6 +9,7 @@
         likedAlbumIds: [2],
         likedArtistIds: [2, 3],
         likedPlaylistIds: [1, 2],
+        playlistIds: [2],
         profileImgUrl: "profileImgUrlHere"
       },
       2: {
@@ -18,6 +19,7 @@
         likedAlbumIds: [1, 2, 3],
         likedArtistIds: [1],
         likedPlaylistIds: [1, 2],
+        playlistIds: [1],
         profileImgUrl: "profileImgUrlHere"
       }
     },
