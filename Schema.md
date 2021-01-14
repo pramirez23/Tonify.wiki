@@ -105,6 +105,7 @@
 * `user_id` references `users`
 * index on `name`
 * Each playlist `has_many` likes `as: :likable`
+* `playlists` will have many `songs` through `playlist_songs`
 
 ## `playlist_songs`
 | column name   | data type | details                        |
