@@ -25,7 +25,6 @@
 | `album_id`    | integer   | not null, indexed, foreign key |
 | `title`       | string    | not null, indexed              |
 | `track_num`   | integer   | not null                       |
-| `explicit`    | boolean   | not null                       |
 | `duration`    | integer   | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
