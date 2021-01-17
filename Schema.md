@@ -64,7 +64,6 @@
 | `id`          | integer   | not null, primary key |
 | `name`        | string    | not null, indexed     |
 | `bio`         | text      |                       |
-| `verified`    | boolean   | not null              |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 
@@ -112,7 +111,7 @@
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, indexed, primary key |
 | `playlist_id` | integer   | not null, indexed, foreign key |
-| `song_id `    | integer   | not null, indexed, foreign key |
+| `song_id`     | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
