@@ -16,37 +16,42 @@ The following routes are defined in `App` and will render components beside `Sid
   + `SessionForm`
 + `/search`
   + `SearchBar`
+    + `SearchForm`
   + `SearchNavBar`
-+ `/search/artists`
-    + `ArtistIndex`
-      + `ArtistIndexItem`
-+ `/search/albums`
-    + `AlbumIndex`
-      + `AlbumIndexItem`
-+ `/search/playlists`
-    + `PlaylistIndex`
-      + `PlaylistIndexItem`
-+ `/search/genres`
-    + `GenreIndex`
-      + `GenreIndexItem`
+    + `SearchTabs`
+  + `/search/query`
+    + `SearchResults`
+  + `/search/artists`
+      + `ArtistIndex`
+        + `ArtistIndexItem`
+  + `/search/albums`
+      + `AlbumIndex`
+        + `AlbumIndexItem`
+  + `/search/playlists`
+      + `PlaylistIndex`
+        + `PlaylistIndexItem`
+  + `/search/genres`
+      + `GenreIndex`
+        + `GenreIndexItem`
 + `/library`
   + `LibraryNavBar`
-+ `/library/playlists`
+    + `LibraryTabs`
+  + `/library/playlists`
     + `PlaylistIndex`
       + `PlaylistIndexItem`
-+ `/library/artists`
+  + `/library/artists`
     + `ArtistIndex`
       + `ArtistIndexItem`
-+ `/library/albums`
+  + `/library/albums`
     + `AlbumIndex`
       + `AlbumIndexItem`
-+ `/library/songs`
+  + `/library/songs`
     + `SongIndex`
       + `SongIndexItem`
 + `/playlists/new`
   + `PlaylistForm`
 + `/playlists/:id/edit`
-  + `EditPlaylistForm`
+  + `EditPlaylistModal`
 + `/playlists/:id`
   + `PlaylistComponent`
     + `PlaylistSongs`
