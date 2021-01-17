@@ -20,7 +20,8 @@ The following routes are defined in `App` and will render components beside `Sid
   + `SearchNavBar`
     + `SearchTabs`
   + `/search/query`
-    + `SearchResults`
+    + `SearchResultsIndex`
+      + `SearchResultItem`
   + `/search/artists`
       + `ArtistIndex`
         + `ArtistIndexItem`
