@@ -51,11 +51,10 @@ The following routes are defined in `App` and will render components beside `Sid
       + `SongIndexItem`
 + `/playlists/new`
   + `PlaylistForm`
-+ `/playlists/:id/edit`
-  + `EditPlaylistModal`
 + `/playlists/:id`
   + `PlaylistComponent`
     + `PlaylistSongs`
+  + `EditPlaylistModal`
 + `/albums/:id`
   + `AlbumComponent`
     + `Songs`
