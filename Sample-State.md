@@ -9,7 +9,6 @@
         likedAlbumIds: [2],
         likedArtistIds: [2, 3],
         likedPlaylistIds: [1, 2],
-        playlistIds: [2],
       },
       2: {
         id: 2,
@@ -17,8 +16,7 @@
         likedSongIds: [2, 3],
         likedAlbumIds: [1, 2, 3],
         likedArtistIds: [1],
-        likedPlaylistIds: [1, 2],
-        playlistIds: [1],
+        likedPlaylistIds: [1, 2]
       }
     },
     songs: {
