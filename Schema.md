@@ -7,7 +7,7 @@
 | `last_name`       | string    | not null                  |
 | `email`           | string    | not null, indexed, unique |
 | `birthday`        | date      | not null                  |
-| `gender`          | string    | not null                  |
+| `gender`          | string    |                   |
 | `country`         | string    | not null                  |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
